@@ -1,1 +1,2 @@
-data/
+data/encoded_data.csv
+data/*.csv
